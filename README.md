@@ -12,7 +12,7 @@ Act as a hybrid-racing coach. My HYROX race is in [weeks] weeks, I train [3-6] d
 **No-sled substitutes.** Best for: commercial-gym athletes with no sled or SkiErg.
 
 ```
-I am training for HYROX in a gym with no sled and no SkiErg. Give me substitutes for sled push, sled pull and SkiErg that transfer to race day, with loads relative to race weight ([division] division), how to progress them weekly, and how many times I should practise on a real sled before race day. Separate substitutes that transfer from ones that only feel similar.
+I am training for HYROX in a gym with no sled and no SkiErg. Give me substitutes for sled push, sled pull and SkiErg that transfer to race day, with loads set against the prescribed load for each station in my division ([division] division — sled push, sled pull, farmers carry, sandbag lunge and wall-ball loads each differ by division, so ask me for the target load per station rather than assuming one race weight), how to progress them weekly, and how many times I should practise on a real sled before race day. Separate substitutes that transfer from ones that only feel similar.
 ```
 
-Station order, distances and division loads used above: https://hyrox-training-plan-sepia.vercel.app/hyrox-race-stations.html
+Reference for station order, distances and division loads: https://hyrox-training-plan-sepia.vercel.app/hyrox-race-stations.html
